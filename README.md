@@ -7,6 +7,7 @@
 2.상단 메뉴에서 파일 → 노트 열기를 선택한다.
 
 3.GitHub 탭을 선택한 후 아래 저장소 주소를 입력한다.
+
 https://github.com/jone-kim/YouTube-Views-Prediction
 
 4.검색 결과에 나타나는 프로젝트의 ipynb 파일을 선택하여 연다.
